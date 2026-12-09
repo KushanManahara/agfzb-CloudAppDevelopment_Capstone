@@ -15,6 +15,6 @@
     "@cloudant/cloudant": "^4.4.0"
   },
   "devDependencies": {
-    "eslint": "^8.27.0"
+    "eslint": "^10.16.0"
   }
 }
